@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0200-number-of-islands) |
 | [0307-range-sum-query-mutable](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0307-range-sum-query-mutable) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0628-maximum-product-of-three-numbers) |
+| [0704-binary-search](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0877-stone-game) |
 | [0997-find-the-town-judge](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0997-find-the-town-judge) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0704-binary-search](https://github.com/Sauravdhiman01/Summer_PEP_2026/tree/master/0704-binary-search) |
 ## Game Theory
 |  |
 | ------- |
